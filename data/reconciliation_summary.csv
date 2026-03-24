@@ -1,0 +1,33 @@
+category,department,total_records,passed_records,pass_rate_pct
+Expense,Customer Success,43,39,90.7
+Expense,Engineering,36,30,83.33
+Expense,Finance,37,33,89.19
+Expense,HR,34,32,94.12
+Expense,Marketing,50,46,92.0
+Expense,Operations,40,38,95.0
+Expense,Procurement,43,38,88.37
+Expense,Sales,34,29,85.29
+Inventory,Customer Success,19,16,84.21
+Inventory,Engineering,19,17,89.47
+Inventory,Finance,18,17,94.44
+Inventory,HR,23,17,73.91
+Inventory,Marketing,21,19,90.48
+Inventory,Operations,21,21,100.0
+Inventory,Procurement,11,8,72.73
+Inventory,Sales,16,15,93.75
+Payroll,Customer Success,26,23,88.46
+Payroll,Engineering,23,22,95.65
+Payroll,Finance,25,24,96.0
+Payroll,HR,26,21,80.77
+Payroll,Marketing,33,28,84.85
+Payroll,Operations,19,17,89.47
+Payroll,Procurement,25,24,96.0
+Payroll,Sales,29,26,89.66
+Revenue,Customer Success,35,31,88.57
+Revenue,Engineering,39,33,84.62
+Revenue,Finance,46,42,91.3
+Revenue,HR,55,52,94.55
+Revenue,Marketing,28,26,92.86
+Revenue,Operations,44,40,90.91
+Revenue,Procurement,38,38,100.0
+Revenue,Sales,44,38,86.36
