@@ -61,3 +61,9 @@ python generate_report.py
 ## Author
 Yash Sonawane — Business Analyst | Financial Reporting & Data Quality
 yashsonawane.vercel.app
+
+---
+
+**Yash Sonawane** — Business Analyst | Financial Data Integrity | SQL Reconciliation | Source-to-Report Validation
+
+[Portfolio](https://yashsonawane.vercel.app) · [LinkedIn](https://linkedin.com/in/yash-sonawane25)
