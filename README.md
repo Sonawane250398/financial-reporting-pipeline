@@ -1,4 +1,4 @@
-# Financial Data Quality & Reporting Pipeline
+# Financial Reporting Controls Monitoring Model
 > Automated source-to-report validation pipeline that ingests financial 
 transaction data, runs multi-layer quality checks, flags exceptions by 
 severity, and produces a visual reporting dashboard.
